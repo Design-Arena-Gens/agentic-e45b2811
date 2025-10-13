@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "agentic-e45b2811",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next"
+}
